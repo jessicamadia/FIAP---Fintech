@@ -1,0 +1,59 @@
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Corzinha de destaque da marca */
+.brand-accent {
+  color: #ffdd57;
+}
+
+/* Card principal do dashboard */
+.card-dashboard {
+  border-radius: 1.25rem;
+}
+
+.card-action {
+  border-radius: 1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.12);
+}
+
+/* Badges mais suaves, usando borda e cor do texto */
+.badge-soft-success {
+  color: #198754;
+  background-color: rgba(25, 135, 84, 0.08);
+}
+
+.badge-soft-danger {
+  color: #dc3545;
+  background-color: rgba(220, 53, 69, 0.08);
+}
+
+.badge-soft-primary {
+  color: #0d6efd;
+  background-color: rgba(13, 110, 253, 0.08);
+}
+
+.badge-soft-warning {
+  color: #fd7e14;
+  background-color: rgba(253, 126, 20, 0.08);
+}
+
+.badge.bg-outline {
+  border: 1px solid currentColor;
+}
+
+@media (max-width: 767.98px) {
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .card-dashboard {
+    margin-top: 1.5rem;
+  }
+}

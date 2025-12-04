@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fintech FIAP - Dashboard</title>
+
+  
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        Fintech<span class="brand-accent">FIAP</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Cartões</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Investimentos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Configurações</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <main class="py-5 bg-light">
+    <div class="container">
+
+    
+      <div class="row align-items-center g-4 mb-5">
+        <div class="col-md-6">
+          <h1 class="fw-bold mb-3">
+            Bem-vinda à sua <span class="brand-accent">conta digital</span>
+          </h1>
+          <p class="lead text-muted">
+            Acompanhe seus gastos, metas e investimentos do seu projeto Fintech em um único lugar.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <button class="btn btn-primary btn-lg">
+              Nova transferência
+            </button>
+            <button class="btn btn-outline-primary btn-lg">
+              Adicionar saldo
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card card-dashboard shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-muted mb-3">Saldo disponível</h5>
+              <p class="display-5 fw-bold text-success mb-0">
+                R$ 8.750,90
+              </p>
+              <p class="text-muted small mb-4">
+                Atualizado em 04/12/2025 - 19h32
+              </p>
+
+              <div class="row text-center">
+                <div class="col-6 border-end">
+                  <p class="text-muted small mb-1">Receitas do mês</p>
+                  <p class="fw-semibold text-success">R$ 12.300,00</p>
+                </div>
+                <div class="col-6">
+                  <p class="text-muted small mb-1">Despesas do mês</p>
+                  <p class="fw-semibold text-danger">R$ 3.549,10</p>
+                </div>
+              </div>
+
+              <div class="progress mt-3" style="height: 8px;">
+                <div class="progress-bar" role="progressbar" style="width: 72%;">
+                </div>
+              </div>
+              <p class="small text-muted mt-2 mb-0">
+                Você já atingiu <strong>72%</strong> da meta de reserva de emergência deste mês.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+ 
+      <section class="mb-5">
+        <h2 class="h4 mb-3 fw-semibold">Ações rápidas</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 card-action">
+              <div class="card-body">
+                <h5 class="card-title">Pagar boleto</h5>
+                <p class="card-text text-muted small">
+                  Utilize o saldo da sua conta para pagar boletos com poucos cliques.
+                </p>
+                <a href="#" class="stretched-link">Ir para pagamentos →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 card-action">
+              <div class="card-body">
+                <h5 class="card-title">Investir agora</h5>
+                <p class="card-text text-muted small">
+                  Simule e invista em produtos financeiros alinhados ao seu perfil.
+                </p>
+                <a href="#" class="stretched-link">Ver opções de investimento →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 card-action">
+              <div class="card-body">
+                <h5 class="card-title">Definir metas</h5>
+                <p class="card-text text-muted small">
+                  Crie metas para viagem, reserva de emergência e mais.
+                </p>
+                <a href="#" class="stretched-link">Criar nova meta →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="h4 fw-semibold mb-0">Últimas transações</h2>
+          <a href="#" class="small text-decoration-none">Ver extrato completo</a>
+        </div>
+
+        <div class="table-responsive shadow-sm rounded-3 bg-white">
+          <table class="table mb-0 align-middle">
+            <thead class="table-light">
+              <tr>
+                <th>Data</th>
+                <th>Descrição</th>
+                <th class="text-center">Categoria</th>
+                <th class="text-end">Valor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>04/12/2025</td>
+                <td>Pagamento - Boleto Energia</td>
+                <td class="text-center">
+                  <span class="badge bg-outline badge-soft-danger">Contas</span>
+                </td>
+                <td class="text-end text-danger">- R$ 230,40</td>
+              </tr>
+              <tr>
+                <td>03/12/2025</td>
+                <td>Recebimento - Salário</td>
+                <td class="text-center">
+                  <span class="badge bg-outline badge-soft-success">Renda</span>
+                </td>
+                <td class="text-end text-success">+ R$ 6.500,00</td>
+              </tr>
+              <tr>
+                <td>02/12/2025</td>
+                <td>Transferência - Poupança</td>
+                <td class="text-center">
+                  <span class="badge bg-outline badge-soft-primary">Meta</span>
+                </td>
+                <td class="text-end text-primary">- R$ 800,00</td>
+              </tr>
+              <tr>
+                <td>01/12/2025</td>
+                <td>Cashback cartão</td>
+                <td class="text-center">
+                  <span class="badge bg-outline badge-soft-warning">Recompensa</span>
+                </td>
+                <td class="text-end text-success">+ R$ 35,70</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span class="small text-muted">
+        © 2025 - Projeto Fintech FIAP. Todos os direitos reservados.
+      </span>
+      <span class="small text-muted">
+        Desenvolvido por Jess &middot; FIAP ON
+      </span>
+    </div>
+  </footer>
+
+  
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+</body>
+</html>
